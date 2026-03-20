@@ -34,7 +34,7 @@ export default function App() {
     <div className="page">
       <div className="card">
         <div className="header">
-          <div className="icon">⚡</div>
+          <div className="icon"></div>
           <h1 className="title">Azure Microservices Lab</h1>
           <p className="subtitle">API Gateway Health Monitor</p>
         </div>
@@ -65,7 +65,7 @@ export default function App() {
 
         {status === 'success' && (
           <div className="result success">
-            <span>✓</span> Gateway is healthy
+            <span></span> Gateway is healthy
           </div>
         )}
         {status === 'error' && (
